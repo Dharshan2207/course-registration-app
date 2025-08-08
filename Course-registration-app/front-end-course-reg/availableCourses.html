@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <title>
+            Available Courses
+        </title>
+        <script type="text/javascript" src="courses.js"></script>
+
+        <link rel="stylesheet" href="courses.css">
+    </head>
+
+    <body>
+        <h2>
+            <table border="1" align="center">
+                <tr align="center" style="background-color: rgb(245, 245, 245);">
+                    <th width="100">Course Id</th>
+                    <th width="150">Course Name</th>
+                    <th width="150">Trainer Name</th>
+                    <th width="150">Duration in Hourse</th>
+                </tr>
+
+                <tbody align="center" id="courseBody"></tbody>
+            </table>
+        </h2>
+        
+        <script type="text/javascript">
+            window.onload = function(){
+                showCourses();
+            }
+        </script>
+        
+    </body>
+</html>

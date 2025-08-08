@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <title>
+            Register new Course
+        </title>
+
+        <link rel="stylesheet" href="register.css">
+    </head>
+
+    <body>
+        <h2>
+            <form action="http://localhost:8080/enroll" method="post">
+                <label for="name">Enter your name</label> <br>
+                <input type="text" name="name">
+                <br>
+
+                <label for="emailId">Enter your email</label> <br>
+                <input type="email" name="emailId">
+                <br>
+
+                <label for="courseName">Select your course</label> <br>
+                <select name="courseName" id="courseName">
+                    <option value="Java FSE">Java FSE</option>
+                    <option value="Python ML">Python ML</option>
+                    <option value="DSA">DSA</option>
+                </select>
+
+                <br>
+
+                <button>Submit</button>
+            </form>
+        </h2>
+    </body>
+</html>
